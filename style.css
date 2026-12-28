@@ -1,0 +1,53 @@
+*{box-sizing:border-box}
+:root{color-scheme:light dark;--bg:#fff;--fg:#262626;--muted:#676767;--line:#dcdcdc;--soft:#f6f7f8;--link:#006ab1;--accent:#007acc;--str:#a31515;--kw:#0000ff;--fn:#795e26;--num:#098658;--comment:#008000;--type:#267f99}
+@media(prefers-color-scheme:dark){:root{--bg:#1e1e1e;--fg:#d4d4d4;--muted:#aaa;--line:#414141;--soft:#282828;--link:#4daafc;--accent:#3794ff;--str:#ce9178;--kw:#569cd6;--fn:#dcdcaa;--num:#b5cea8;--comment:#6a9955;--type:#4ec9b0}}
+body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.6 "Segoe UI","Malgun Gothic",sans-serif;overflow:hidden}
+main{height:calc(100vh - 25px);overflow:auto;padding:14px max(22px,calc((100% - 940px)/2)) 50px;overflow-wrap:anywhere}
+section{display:flow-root}
+footer{display:flex;align-items:center;height:25px;gap:15px;padding:0 12px;border-top:1px solid var(--line);color:var(--muted);font-size:12px;white-space:nowrap;font-variant-numeric:tabular-nums}
+#file{overflow:hidden;text-overflow:ellipsis}
+#size{margin-right:auto}
+button{background:none;border:0;color:inherit;font:inherit;cursor:pointer;padding:2px 5px}
+button:hover{background:var(--soft);color:var(--link)}
+h1,h2,h3,h4,h5,h6{line-height:1.3;font-weight:600;margin:1.25em 0 .55em}
+h1,h2{border-bottom:1px solid var(--line);padding-bottom:.3em}
+h1{font-size:2em}h2{font-size:1.5em}h3{font-size:1.25em}
+section:first-child>:first-child{margin-top:8px}
+p,ul,ol,pre,table,blockquote{margin:0 0 16px}
+li>ul,li>ol{margin-bottom:0}
+li+li{margin-top:3px}
+ul,ol{padding-left:2em}
+.task-list-item{list-style:none;margin-left:-1.6em}
+input{accent-color:var(--accent)}
+a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
+blockquote{margin-left:0;padding:1px 16px;background:var(--soft);border-left:4px solid var(--accent)}
+blockquote>:last-child{margin-bottom:5px}
+hr{border:0;border-top:2px solid var(--line)}
+table{display:block;overflow:auto;border-collapse:collapse;width:max-content;max-width:100%}
+th,td{border:1px solid var(--line);padding:5px 12px}
+tr:nth-child(even){background:var(--soft)}
+code,pre{background:var(--soft);font:13.5px/1.55 Consolas,"Malgun Gothic",monospace;border-radius:4px;tab-size:4}
+code{padding:.15em .35em}pre{padding:15px;overflow:auto}pre code{padding:0}
+img,svg{max-width:100%;height:auto}
+figure{margin:14px 0;overflow:auto;text-align:center}
+.hljs-string,.hljs-regexp,.hljs-attr{color:var(--str)}
+.hljs-keyword,.hljs-literal,.hljs-name,.hljs-meta,.hljs-tag{color:var(--kw)}
+.hljs-title,.hljs-built_in,.hljs-section{color:var(--fn)}
+.hljs-number,.hljs-symbol{color:var(--num)}
+.hljs-comment,.hljs-quote{color:var(--comment)}
+.hljs-type,.hljs-title.class_,.hljs-attribute,.hljs-selector-class{color:var(--type)}
+.empty{height:100%;display:grid;place-content:center;text-align:center;color:var(--muted)}
+.empty button{color:var(--link);font-size:16px}
+
+.math-scroll,.display_formula{display:block;overflow-x:auto;overflow-wrap:normal}
+.math-scroll .katex-display{width:max-content;min-width:100%}
+.katex svg{max-width:none;height:100%}
+.math-error{color:var(--str);white-space:pre-wrap;font-family:Consolas,monospace}
+
+body>#link-preview{
+ position:fixed;left:5px;bottom:29px;z-index:10;pointer-events:none;
+ max-width:calc(100vw - 24px);padding:3px 9px;
+ white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+ background:var(--soft);color:var(--fg);border:1px solid var(--line);
+ border-radius:6px;box-shadow:0 2px 7px #0002;font:12px/1.5 "Segoe UI",sans-serif
+}
